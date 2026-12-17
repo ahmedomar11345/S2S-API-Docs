@@ -44,7 +44,7 @@
             }
           }
         },
-        "operationId": "Admin_users"
+        "operationId": "Admin-users"
       }
     },
     "/api/v1/Admin/users/{id}/toggle-lock": {
@@ -86,7 +86,7 @@
             }
           }
         },
-        "operationId": "Admin_toggle_lock"
+        "operationId": "Admin-toggle-lock"
       }
     },
     "/api/v1/Admin/users/{id}/tier": {
@@ -147,7 +147,7 @@
             }
           }
         },
-        "operationId": "Admin_tier"
+        "operationId": "Admin-tier"
       }
     },
     "/api/v1/Auth/Login": {
@@ -197,7 +197,7 @@
           }
         },
         "summary": "Sign in with email and password",
-        "operationId": "Authentication_Login",
+        "operationId": "Authentication-Login",
         "security": [],
         "description": "No bearer token required."
       }
@@ -249,7 +249,7 @@
           }
         },
         "summary": "Sign in with a Firebase ID token",
-        "operationId": "Authentication_google_login",
+        "operationId": "Authentication-google-login",
         "security": [],
         "description": "No bearer token required."
       }
@@ -284,7 +284,7 @@
           }
         },
         "summary": "Create an account",
-        "operationId": "Authentication_Register",
+        "operationId": "Authentication-Register",
         "security": [],
         "description": "No bearer token required."
       }
@@ -336,7 +336,7 @@
           }
         },
         "summary": "Verify an email address",
-        "operationId": "Authentication_VerifyEmail",
+        "operationId": "Authentication-VerifyEmail",
         "security": [],
         "description": "No bearer token required."
       }
@@ -388,7 +388,7 @@
           }
         },
         "summary": "Refresh a session",
-        "operationId": "Authentication_RefreshToken",
+        "operationId": "Authentication-RefreshToken",
         "security": [],
         "description": "No bearer token required."
       }
@@ -423,7 +423,7 @@
           }
         },
         "summary": "Sign out",
-        "operationId": "Authentication_Logout",
+        "operationId": "Authentication-Logout",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -447,7 +447,7 @@
           }
         },
         "summary": "Resend the verification code",
-        "operationId": "Authentication_ResendOtp",
+        "operationId": "Authentication-ResendOtp",
         "security": [],
         "description": "No bearer token required."
       }
@@ -482,7 +482,7 @@
           }
         },
         "summary": "Request a password reset",
-        "operationId": "Authentication_ForgotPassword",
+        "operationId": "Authentication-ForgotPassword",
         "security": [],
         "description": "No bearer token required."
       }
@@ -517,7 +517,7 @@
           }
         },
         "summary": "Reset a password",
-        "operationId": "Authentication_ResetPassword",
+        "operationId": "Authentication-ResetPassword",
         "security": [],
         "description": "No bearer token required."
       }
@@ -552,7 +552,7 @@
           }
         },
         "summary": "Change a password",
-        "operationId": "Authentication_ChangePassword",
+        "operationId": "Authentication-ChangePassword",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -584,7 +584,7 @@
           }
         },
         "summary": "Get the current profile",
-        "operationId": "Authentication_CurrentUser",
+        "operationId": "Authentication-CurrentUser",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -618,7 +618,7 @@
           }
         },
         "summary": "Update a notification token",
-        "operationId": "Authentication_UpdateFcmToken",
+        "operationId": "Authentication-UpdateFcmToken",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -669,7 +669,7 @@
           }
         },
         "summary": "Edit profile details",
-        "operationId": "Authentication_UpdateProfile",
+        "operationId": "Authentication-UpdateProfile",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -703,7 +703,7 @@
           }
         },
         "summary": "Request an email change",
-        "operationId": "Authentication_ChangeEmail",
+        "operationId": "Authentication-ChangeEmail",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -737,7 +737,7 @@
           }
         },
         "summary": "Confirm an email change",
-        "operationId": "Authentication_ConfirmEmailChange",
+        "operationId": "Authentication-ConfirmEmailChange",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -772,7 +772,7 @@
           }
         },
         "summary": "Upload a profile photo",
-        "operationId": "Authentication_UploadProfileImage",
+        "operationId": "Authentication-UploadProfileImage",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -884,7 +884,7 @@
             }
           }
         },
-        "operationId": "Translate_sign_to_text"
+        "operationId": "Translate-sign-to-text"
       }
     },
     "/api/v1/Translate/audio-to-text": {
@@ -983,7 +983,7 @@
             }
           }
         },
-        "operationId": "Translate_audio_to_text"
+        "operationId": "Translate-audio-to-text"
       }
     },
     "/api/v1/Translate/text-to-sign": {
@@ -1101,7 +1101,7 @@
             }
           }
         },
-        "operationId": "Translate_text_to_sign"
+        "operationId": "Translate-text-to-sign"
       }
     },
     "/api/v1/Translate/history": {
@@ -1202,7 +1202,7 @@
             }
           }
         },
-        "operationId": "Translate_history"
+        "operationId": "Translate-history"
       }
     },
     "/api/v1/Translate/audio-to-sign": {
@@ -1315,7 +1315,7 @@
             }
           }
         },
-        "operationId": "Translate_audio_to_sign"
+        "operationId": "Translate-audio-to-sign"
       }
     },
     "/api/v1/Translate/quota": {
@@ -1346,7 +1346,7 @@
             }
           }
         },
-        "operationId": "Translate_quota",
+        "operationId": "Translate-quota",
         "description": "Requires a JWT bearer token."
       }
     },
@@ -1379,7 +1379,7 @@
           }
         },
         "summary": "Retrieve a media file",
-        "operationId": "Translate__fileName_",
+        "operationId": "Translate-fileName",
         "description": "Requires a JWT bearer token."
       }
     }

@@ -51,3 +51,5 @@ nav{gap:12px 8px;justify-content:space-between}nav a{font-size:12px}
 .swagger-ui .opblock-body .opblock-section-request-body .table-container{overflow-x:auto}
 @media(max-width:600px){.swagger-ui .opblock-body table.parameters td:first-child,.swagger-ui .opblock-body table.parameters th:first-child,.swagger-ui .opblock-body table tbody tr td:first-child .parameter__name,.swagger-ui .opblock-body .opblock-section-request-body table td:first-child{min-width:108px}}
 
+@media(max-width:600px){.swagger-ui .responses-inner .response-col_description select{font-size:12px;padding-left:5px;padding-right:23px;min-width:134px}}
+
